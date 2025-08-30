@@ -1,0 +1,83 @@
+*{
+    margin:0 ;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body{
+    line-height: 1.4;
+    background:lightslategray;
+    color: white;
+}
+
+header{
+    background:darkcyan;
+    color:white;
+    padding: 1rem;
+    text-align: center;
+
+}
+
+header nav{
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.home{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    height: 80vh;
+    background:linear-gradient(to right,voilet,#2575fc)
+}
+
+.home h1{
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.home p{
+    font-size: 1.2rem;
+}
+
+section{
+    padding: 3rem 2rem;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.about,.contact{
+    text-align: center;
+}
+
+.project{
+    display: grid;
+    grid-template-columns: repeat(auto-fit);
+    gap: 20px;
+}
+
+.project-card{
+    background: darkgrey;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0,0,1);
+    transition: transform 0.3s ease;
+    margin: 5px;
+}
+
+.project-card:hover{
+    transform: translateY(-10px);
+}
+
+footer{
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
